@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Rancho&display=swap');
+
+@theme{
+    --font-rancho :"Rancho", cursive;
+}
+
+ @layer components {
+    .my-container{
+        @apply
+        max-w-[1320px] w-[81%] mx-auto 
+    }
+ }
+
+*{
+    @apply
+    font-rancho
+}
+
+
+/* img{
+    @apply
+     w-f
+} */
+
+
+.title-shadow{
+    text-shadow: 2px 2px 5px black;
+   
+}
