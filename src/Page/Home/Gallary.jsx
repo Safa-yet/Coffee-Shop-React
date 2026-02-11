@@ -10,7 +10,7 @@ import Cup8 from '../../images/cups/Rectangle 16.png'
 
 const Gallary = () => {
     return (
-        <div className='my-container'>
+        <div className='my-container my-12'>
           <div className='text-center my-6'>
             <h1 >Follow Us Now</h1>
             <p className='text-[#331A15] font-semibold text-[55px] title-shadow'>Follow on Instagram</p>
@@ -36,7 +36,7 @@ const Gallary = () => {
             </div>
             <div>
 
-            <img src={Cup5} alt="" />
+            <img src={Cup5} alt="" /> 
             </div>
             <div>
 

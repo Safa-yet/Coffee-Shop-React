@@ -26,7 +26,7 @@ const Menu = () => {
         <div className='grid lg:grid-cols-2 gap-6 mt-12'>
             {/* Card 1 */}
             <div className="card px-12 py-8 rounded-xl bg-[#F5F4F1] md:flex items-center justify-between">
-                <img src={cup1} alt="cup1" />
+                <img src={cup1} alt="cup1"  className='mx-auto'/>
                 <div className="card-bio list-none space-y-1.5">
                     <li><b>Name :</b> Americano</li>
                     <li><b>Chef :</b> Mr mar</li>
@@ -40,7 +40,7 @@ const Menu = () => {
             </div>
             {/* Card 2 */}
             <div className="card px-12 py-8 rounded-xl bg-[#F5F4F1] md:flex items-center justify-between">
-                <img src={cup2} alt="cup1" />
+                <img src={cup2} alt="cup1"  className='mx-auto'/>
                 <div className="card-bio list-none space-y-1.5">
                     <li><b>Name :</b> Americano</li>
                     <li><b>Chef :</b> Mr mar</li>
@@ -54,7 +54,7 @@ const Menu = () => {
             </div>
              {/* Card 3 */}
             <div className="card px-12 py-8 rounded-xl bg-[#F5F4F1] md:flex  items-center justify-between">
-                <img src={cup3} alt="cup1" />
+                <img src={cup3} alt="cup1"  className='mx-auto'/>
                 <div className="card-bio list-none space-y-1.5">
                     <li><b>Name :</b> Americano</li>
                     <li><b>Chef :</b> Mr mar</li>
@@ -68,7 +68,7 @@ const Menu = () => {
             </div>
              {/* Card 4 */}
             <div className="card px-12 py-8 rounded-xl bg-[#F5F4F1] md:flex items-center justify-between">
-                <img src={cup4} alt="cup1" />
+                <img src={cup4} alt="cup1"  className='mx-auto'/>
                 <div className="card-bio list-none space-y-1.5">
                     <li><b>Name :</b> Americano</li>
                     <li><b>Chef :</b> Mr mar</li>
@@ -82,7 +82,7 @@ const Menu = () => {
             </div>
              {/* Card 5 */}
             <div className="card px-12 py-8 rounded-xl bg-[#F5F4F1] md:flex items-center justify-between">
-                <img src={cup5} alt="cup1" />
+                <img src={cup5} alt="cup1"  className='mx-auto'/>
                 <div className="card-bio list-none space-y-1.5">
                     <li><b>Name :</b> Americano</li>
                     <li><b>Chef :</b> Mr mar</li>
@@ -96,7 +96,7 @@ const Menu = () => {
             </div>
              {/* Card 6 */}
             <div className="card px-12 py-8 rounded-xl bg-[#F5F4F1] md:flex items-center justify-between">
-                <img src={cup6} alt="cup1" />
+                <img src={cup6} alt="cup1"  className='mx-auto'/>
                 <div className="card-bio list-none space-y-1.5">
                     <li><b>Name :</b> Americano</li>
                     <li><b>Chef :</b> Mr mar</li>

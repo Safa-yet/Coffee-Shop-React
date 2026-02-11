@@ -11,8 +11,8 @@ const Hero = () => {
         className="lg:h-screen bg-cover bg-center bg-no-repeat flex items-center  justify-center py-11"
       >
       
-          <div className="max-w-165 text-white ml-12 space-y-6">
-            <h1 className="md:text-5xl ">
+          <div className="max-w-165 text-white ml-28 space-y-6">
+            <h1 className="md:text-5xl  lg:text-6xl">
               Would you like a Cup of Delicious Coffee?
             </h1>
             <p>
